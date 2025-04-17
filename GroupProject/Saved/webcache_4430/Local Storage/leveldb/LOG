@@ -1,3 +1,2 @@
-2025/04/08-10:16:35.945 21838 Reusing MANIFEST C:/Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/webcache_4430\Local Storage\leveldb/MANIFEST-000001
-2025/04/08-10:16:35.947 21838 Recovering log #3
-2025/04/08-10:16:35.949 21838 Reusing old log C:/Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/webcache_4430\Local Storage\leveldb/000003.log 
+2025/04/16-16:49:16.914 64d4 Creating DB C:/UnrealProjects/cs-476-final-project/GroupProject/Saved/webcache_4430\Local Storage\leveldb since it was missing.
+2025/04/16-16:49:16.929 64d4 Reusing MANIFEST C:/UnrealProjects/cs-476-final-project/GroupProject/Saved/webcache_4430\Local Storage\leveldb/MANIFEST-000001
