@@ -4772,3 +4772,70 @@ Make sure '/Game/FirstPerson/Blueprints/Actors/BP_Box.BP_Box_C' has been compile
 [2025.04.22-21.04.52:495][188]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2025.04.22-21.04.52:495][188]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2025.04.22-21.04.52:495][188]AssetCheck: /Game/Maps/lcmilesLevel Validating asset
+[2025.04.22-21.05.15:613][889]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5954.450684
+[2025.04.22-21.05.15:833][915]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.04.22-21.05.15:833][915]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5954.662109, Update Interval: 312.722565
+[2025.04.22-21.06.41:102][393]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.22-21.06.41:144][393]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacter_BP] ([2] browsable assets)...
+[2025.04.22-21.06.41:218][393]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/Character/rcbCharacter_BP.rcbCharacter_BP]
+[2025.04.22-21.06.41:218][393]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacter_BP]
+[2025.04.22-21.06.41:260][393]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacter_BP
+[2025.04.22-21.06.41:261][393]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacter_BP02864F0B40DEA3B0BC71A78D8120F8BF.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacter_BP.uasset'
+[2025.04.22-21.06.41:276][393]LogFileHelpers: InternalPromptForCheckoutAndSave took 174.644 ms (total: 11.7 sec)
+[2025.04.22-21.06.41:321][393]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.22-21.06.41:321][393]LogContentValidation: Enabled validators:
+[2025.04.22-21.06.41:321][393]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.22-21.06.41:321][393]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.22-21.06.41:321][393]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.22-21.06.41:321][393]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.22-21.06.41:321][393]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.22-21.06.41:321][393]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.22-21.06.41:322][393]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacter_BP Validating asset
+[2025.04.22-21.07.42:279][232]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.22-21.07.42:322][232]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacter_BP] ([2] browsable assets)...
+[2025.04.22-21.07.42:322][232]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacter_BP]
+[2025.04.22-21.07.42:369][232]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacter_BP
+[2025.04.22-21.07.42:371][232]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacter_BP707BBD8B405B074AC2E905A999497834.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacter_BP.uasset'
+[2025.04.22-21.07.42:386][232]LogFileHelpers: InternalPromptForCheckoutAndSave took 107.260 ms (total: 11.8 sec)
+[2025.04.22-21.07.42:427][232]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.22-21.07.42:427][232]LogContentValidation: Enabled validators:
+[2025.04.22-21.07.42:427][232]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.22-21.07.42:427][232]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.22-21.07.42:427][232]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.22-21.07.42:427][232]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.22-21.07.42:427][232]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.22-21.07.42:427][232]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.22-21.07.42:427][232]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacter_BP Validating asset
+[2025.04.22-21.11.21:410][377]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6320.260742
+[2025.04.22-21.11.21:544][393]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.04.22-21.11.21:545][394]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6320.386719, Update Interval: 310.616791
+[2025.04.22-21.14.02:134][498]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.22-21.14.02:175][498]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacter_BP] ([2] browsable assets)...
+[2025.04.22-21.14.02:175][498]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacter_BP]
+[2025.04.22-21.14.02:225][498]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacter_BP
+[2025.04.22-21.14.02:228][498]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacter_BP0AB8B7094DAED7EFDDCB40B93A7A3663.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacter_BP.uasset'
+[2025.04.22-21.14.02:242][498]LogFileHelpers: InternalPromptForCheckoutAndSave took 108.843 ms (total: 11.9 sec)
+[2025.04.22-21.14.02:285][498]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.22-21.14.02:285][498]LogContentValidation: Enabled validators:
+[2025.04.22-21.14.02:285][498]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.22-21.14.02:285][498]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.22-21.14.02:285][498]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.22-21.14.02:285][498]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.22-21.14.02:285][498]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.22-21.14.02:285][498]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.22-21.14.02:285][498]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacter_BP Validating asset
+[2025.04.22-21.14.04:371][722]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.22-21.14.04:419][722]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacter_BP] ([2] browsable assets)...
+[2025.04.22-21.14.04:419][722]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacter_BP]
+[2025.04.22-21.14.04:472][722]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacter_BP
+[2025.04.22-21.14.04:474][722]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacter_BP5697A181442D862B767D81BB8DC84F49.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacter_BP.uasset'
+[2025.04.22-21.14.04:489][722]LogFileHelpers: InternalPromptForCheckoutAndSave took 118.310 ms (total: 12.0 sec)
+[2025.04.22-21.14.04:533][722]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.22-21.14.04:533][722]LogContentValidation: Enabled validators:
+[2025.04.22-21.14.04:533][722]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.22-21.14.04:533][722]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.22-21.14.04:533][722]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.22-21.14.04:533][722]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.22-21.14.04:533][722]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.22-21.14.04:533][722]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.22-21.14.04:534][722]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacter_BP Validating asset
