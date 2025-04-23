@@ -10,14 +10,16 @@
 				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/FirstPerson/Blueprints/GameModes/BP_TestMapGM.uasset",
 				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/FirstPerson/Blueprints/GameModes/BP_rcbGM.uasset",
 				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/rcbPuzzle/BP_rcbInterface.uasset",
-				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/Meshes/SM_rcbEndDoor.uasset",
-				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/Meshes/SM_Monitor_Puzzle.uasset",
-				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/rcbPuzzle/SM_Monitor_Puzzle.uasset",
 				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/rcbPuzzle/BP_MonitorPuzzle.uasset",
 				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/FirstPerson/Input/Actions/IA_Use.uasset",
 				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/FirstPerson/Input/IMC_Default.uasset",
 				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/rcbPuzzle/BP_rcbPuzzleCheck.uasset",
-				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/rcbPuzzle/BP_rcbEndDoor.uasset"
+				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/rcbPuzzle/BP_rcbEndDoor.uasset",
+				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/rcbPuzzle/cyberpunk.uasset",
+				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/rcbPuzzle/BP_LevelTeleport.uasset",
+				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/Meshes/SM_rcbEndDoor.uasset",
+				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/Meshes/SM_Monitor_Puzzle.uasset",
+				"C:/Users/Owner/Documents/Unreal Projects/CS476Final/GroupProject/Content/rcbPuzzle/SM_Monitor_Puzzle.uasset"
 			]
 		}
 	]
