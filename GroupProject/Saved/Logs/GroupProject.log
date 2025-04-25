@@ -1495,3 +1495,867 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2025.04.25-21.23.28:602][477]LogUObjectHash: Compacting FUObjectHashTables data took   1.32ms
 [2025.04.25-21.23.28:655][478]LogPlayLevel: Display: Destroying online subsystem :Context_7
 [2025.04.25-21.23.28:919][509]Cmd: SELECT NONE
+[2025.04.25-21.24.29:496][950]LogSlate: Took 0.000439 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2025.04.25-21.24.29:515][951]LogChaosDD: Creating Chaos Debug Draw Scene for world World_5
+[2025.04.25-21.24.29:654][955]LogChaosDD: Creating Chaos Debug Draw Scene for world World_6
+[2025.04.25-21.24.34:628][496]LogUObjectHash: Compacting FUObjectHashTables data took   1.66ms
+[2025.04.25-21.24.34:630][496]LogStreaming: Display: FlushAsyncLoading(528): 1 QueuedPackages, 0 AsyncPackages
+[2025.04.25-21.24.34:821][496]LogDerivedDataCache: C:/Users/logan/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2025.04.25-21.24.35:130][496]LogChaosDD: Creating Chaos Debug Draw Scene for world lcmilesLevel
+[2025.04.25-21.24.35:148][496]LogAssetEditorSubsystem: Opening Asset editor for World /Game/Maps/lcmilesLevel.lcmilesLevel
+[2025.04.25-21.24.35:203][496]LogWorld: UWorld::CleanupWorld for TestMap, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.24.35:203][496]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.24.35:225][496]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.25-21.24.35:229][496]LogUObjectHash: Compacting FUObjectHashTables data took   1.46ms
+[2025.04.25-21.24.35:242][496]LogWorld: UWorld::CleanupWorld for lcmilesLevel, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.24.35:243][496]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.24.35:271][496]LogUObjectHash: Compacting FUObjectHashTables data took   1.53ms
+[2025.04.25-21.24.35:293][496]LogUObjectHash: Compacting FUObjectHashTables data took   1.53ms
+[2025.04.25-21.24.35:330][496]LogAudio: Display: Audio Device (ID: 1) registered with world 'lcmilesLevel'.
+[2025.04.25-21.24.35:330][496]LogChaosDD: Creating Chaos Debug Draw Scene for world lcmilesLevel
+[2025.04.25-21.24.35:393][496]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.04.25-21.24.35:420][496]LogUObjectHash: Compacting FUObjectHashTables data took   1.27ms
+[2025.04.25-21.24.35:433][496]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.04.25-21.24.35:434][496]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.079ms to complete.
+[2025.04.25-21.24.36:539][569]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.25-21.24.36:548][569]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.25-21.24.36:581][569]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.24.36:594][569]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012969s)
+[2025.04.25-21.24.36:594][569]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/lcmilesLevel.lcmilesLevel to /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel (0.013015s)
+[2025.04.25-21.24.36:617][569]LogUObjectHash: Compacting FUObjectHashTables data took   1.83ms
+[2025.04.25-21.24.36:619][569]LogChaosDD: Creating Chaos Debug Draw Scene for world lcmilesLevel
+[2025.04.25-21.24.36:620][569]LogPlayLevel: PIE: World Init took: (0.001371s)
+[2025.04.25-21.24.36:621][569]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2025.04.25-21.24.36:621][569]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.25-21.24.36:621][569]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.25-21.24.36:621][569]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.25-21.24.36:621][569]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.25-21.24.36:621][569]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.25-21.24.36:621][569]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.25-21.24.36:621][569]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.25-21.24.36:621][569]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.25-21.24.36:621][569]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.25-21.24.36:621][569]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.25-21.24.36:621][569]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.25-21.24.36:623][569]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.25-21.24.36:653][569]LogAudioMixer: Display: Using Audio Hardware Device SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+[2025.04.25-21.24.36:653][569]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.25-21.24.36:653][569]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.25-21.24.36:653][569]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.25-21.24.36:654][569]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=4
+[2025.04.25-21.24.36:654][569]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=4
+[2025.04.25-21.24.36:657][569]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2025.04.25-21.24.36:657][569]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=4
+[2025.04.25-21.24.36:657][569]LogInit: FAudioDevice initialized with ID 4.
+[2025.04.25-21.24.36:657][569]LogAudio: Display: Audio Device (ID: 4) registered with world 'lcmilesLevel'.
+[2025.04.25-21.24.36:657][569]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 4
+[2025.04.25-21.24.36:659][569]LogLoad: Game class is 'BP_lcmilesGM_C'
+[2025.04.25-21.24.36:670][569]LogWorld: Bringing World /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel up for play (max tick rate 0) at 2025.04.25-16.24.36
+[2025.04.25-21.24.36:671][569]LogWorld: Bringing up level for play took: 0.011182
+[2025.04.25-21.24.36:673][569]LogOnline: OSS: Created online subsystem instance for: :Context_10
+[2025.04.25-21.24.36:679][569]PIE: Server logged in
+[2025.04.25-21.24.36:680][569]PIE: Play in editor total start time 0.132 seconds.
+[2025.04.25-21.24.36:688][569]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'S_MainAmbient'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.24.36:688][569]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'cyberpunk'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.24.40:689][805]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2025.04.25-21.24.40:689][805]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2025.04.25-21.24.40:689][805]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2025.04.25-21.24.47:177][231]Cmd: quit
+[2025.04.25-21.24.47:179][231]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.24.47:179][231]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.24.47:212][231]LogWorld: UWorld::CleanupWorld for lcmilesLevel, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.24.47:217][231]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.24.47:220][231]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.25-21.24.47:225][231]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.24.47:244][231]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.24.47:245][231]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 4
+[2025.04.25-21.24.47:245][231]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2025.04.25-21.24.47:247][231]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2025.04.25-21.24.47:257][231]LogUObjectHash: Compacting FUObjectHashTables data took   1.71ms
+[2025.04.25-21.24.47:307][232]LogPlayLevel: Display: Destroying online subsystem :Context_10
+[2025.04.25-21.24.48:265][344]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.25-21.24.48:278][344]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.25-21.24.48:278][344]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.24.48:291][344]LogPlayLevel: PIE: StaticDuplicateObject took: (0.013031s)
+[2025.04.25-21.24.48:291][344]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/lcmilesLevel.lcmilesLevel to /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel (0.013067s)
+[2025.04.25-21.24.48:313][344]LogUObjectHash: Compacting FUObjectHashTables data took   1.55ms
+[2025.04.25-21.24.48:314][344]LogChaosDD: Creating Chaos Debug Draw Scene for world lcmilesLevel
+[2025.04.25-21.24.48:316][344]LogPlayLevel: PIE: World Init took: (0.001554s)
+[2025.04.25-21.24.48:317][344]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2025.04.25-21.24.48:317][344]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.25-21.24.48:317][344]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.25-21.24.48:317][344]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.25-21.24.48:317][344]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.25-21.24.48:317][344]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.25-21.24.48:317][344]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.25-21.24.48:317][344]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.25-21.24.48:317][344]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.25-21.24.48:317][344]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.25-21.24.48:317][344]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.25-21.24.48:317][344]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.25-21.24.48:320][344]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.25-21.24.48:354][344]LogAudioMixer: Display: Using Audio Hardware Device SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+[2025.04.25-21.24.48:354][344]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.25-21.24.48:354][344]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.25-21.24.48:354][344]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.25-21.24.48:355][344]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=5
+[2025.04.25-21.24.48:355][344]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=5
+[2025.04.25-21.24.48:358][344]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=5
+[2025.04.25-21.24.48:358][344]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=5
+[2025.04.25-21.24.48:358][344]LogInit: FAudioDevice initialized with ID 5.
+[2025.04.25-21.24.48:358][344]LogAudio: Display: Audio Device (ID: 5) registered with world 'lcmilesLevel'.
+[2025.04.25-21.24.48:358][344]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 5
+[2025.04.25-21.24.48:361][344]LogLoad: Game class is 'BP_lcmilesGM_C'
+[2025.04.25-21.24.48:372][344]LogWorld: Bringing World /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel up for play (max tick rate 0) at 2025.04.25-16.24.48
+[2025.04.25-21.24.48:373][344]LogWorld: Bringing up level for play took: 0.011397
+[2025.04.25-21.24.48:375][344]LogOnline: OSS: Created online subsystem instance for: :Context_11
+[2025.04.25-21.24.48:379][344]PIE: Server logged in
+[2025.04.25-21.24.48:380][344]PIE: Play in editor total start time 0.102 seconds.
+[2025.04.25-21.24.48:385][344]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'S_MainAmbient'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.24.48:385][344]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'cyberpunk'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.24.49:226][391]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2025.04.25-21.24.49:226][391]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2025.04.25-21.24.49:226][391]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2025.04.25-21.24.55:198][753]Cmd: quit
+[2025.04.25-21.24.55:198][753]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.24.55:198][753]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.24.55:222][753]LogWorld: UWorld::CleanupWorld for lcmilesLevel, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.24.55:224][753]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.24.55:227][753]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.25-21.24.55:232][753]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.24.55:253][753]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.24.55:254][753]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 5
+[2025.04.25-21.24.55:254][753]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5
+[2025.04.25-21.24.55:256][753]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5
+[2025.04.25-21.24.55:264][753]LogUObjectHash: Compacting FUObjectHashTables data took   1.52ms
+[2025.04.25-21.24.55:324][754]LogPlayLevel: Display: Destroying online subsystem :Context_11
+[2025.04.25-21.25.15:103][991]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.25.15:103][991]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.25.15:135][991]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/MyGameInstance.MyGameInstance
+[2025.04.25-21.25.15:136][991]LogChaosDD: Creating Chaos Debug Draw Scene for world World_7
+[2025.04.25-21.25.15:488][991]LogUObjectHash: Compacting FUObjectHashTables data took   1.41ms
+[2025.04.25-21.25.42:422][873]LogSlate: Took 0.000487 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2025.04.25-21.26.20:623][169]LogSelectionDetails: Warning: NavigateToFunctionSource:  Unable to find source file and line number for 'UGameplayStatics::LoadGameFromSlot' [Element not found.]
+[2025.04.25-21.27.17:764][656]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.27.17:811][656]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/MyGameInstance] ([2] browsable assets)...
+[2025.04.25-21.27.17:813][656]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/MyGameInstance]
+[2025.04.25-21.27.17:823][656]LogSavePackage: Moving output files for package: /Game/Blueprints/MyGameInstance
+[2025.04.25-21.27.17:824][656]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/MyGameInstance67EB9D6D45D5B6881CF23A8431B608E8.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/Blueprints/MyGameInstance.uasset'
+[2025.04.25-21.27.17:843][656]LogFileHelpers: InternalPromptForCheckoutAndSave took 78.837 ms
+[2025.04.25-21.27.17:890][656]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.27.17:890][656]LogContentValidation: Enabled validators:
+[2025.04.25-21.27.17:890][656]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.27.17:891][656]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.27.17:891][656]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.27.17:891][656]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.27.17:891][656]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.27.17:891][656]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.27.17:891][656]AssetCheck: /Game/Blueprints/MyGameInstance Validating asset
+[2025.04.25-21.27.19:633][857]LogUObjectHash: Compacting FUObjectHashTables data took   1.71ms
+[2025.04.25-21.27.21:200][ 34]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.25-21.27.21:208][ 34]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.25-21.27.21:209][ 34]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.27.21:221][ 34]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012856s)
+[2025.04.25-21.27.21:222][ 34]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/lcmilesLevel.lcmilesLevel to /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel (0.012902s)
+[2025.04.25-21.27.21:244][ 34]LogUObjectHash: Compacting FUObjectHashTables data took   1.67ms
+[2025.04.25-21.27.21:246][ 34]LogChaosDD: Creating Chaos Debug Draw Scene for world lcmilesLevel
+[2025.04.25-21.27.21:247][ 34]LogPlayLevel: PIE: World Init took: (0.001378s)
+[2025.04.25-21.27.21:248][ 34]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2025.04.25-21.27.21:248][ 34]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.25-21.27.21:248][ 34]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.25-21.27.21:248][ 34]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.25-21.27.21:248][ 34]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.25-21.27.21:248][ 34]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.25-21.27.21:248][ 34]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.25-21.27.21:249][ 34]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.25-21.27.21:249][ 34]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.25-21.27.21:249][ 34]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.25-21.27.21:249][ 34]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.25-21.27.21:249][ 34]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.25-21.27.21:251][ 34]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.25-21.27.21:288][ 34]LogAudioMixer: Display: Using Audio Hardware Device SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+[2025.04.25-21.27.21:288][ 34]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.25-21.27.21:288][ 34]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.25-21.27.21:288][ 34]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.25-21.27.21:289][ 34]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=6
+[2025.04.25-21.27.21:289][ 34]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=6
+[2025.04.25-21.27.21:292][ 34]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=6
+[2025.04.25-21.27.21:292][ 34]LogInit: FAudioDevice initialized with ID 6.
+[2025.04.25-21.27.21:292][ 34]LogAudio: Display: Audio Device (ID: 6) registered with world 'lcmilesLevel'.
+[2025.04.25-21.27.21:292][ 34]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=6
+[2025.04.25-21.27.21:292][ 34]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 6
+[2025.04.25-21.27.21:325][ 34]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.27.21:325][ 34]LogLoad: Game class is 'BP_lcmilesGM_C'
+[2025.04.25-21.27.21:336][ 34]LogWorld: Bringing World /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel up for play (max tick rate 0) at 2025.04.25-16.27.21
+[2025.04.25-21.27.21:337][ 34]LogWorld: Bringing up level for play took: 0.011807
+[2025.04.25-21.27.21:340][ 34]LogOnline: OSS: Created online subsystem instance for: :Context_13
+[2025.04.25-21.27.21:345][ 34]PIE: Server logged in
+[2025.04.25-21.27.21:346][ 34]PIE: Play in editor total start time 0.137 seconds.
+[2025.04.25-21.27.21:353][ 34]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'S_MainAmbient'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.27.21:353][ 34]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'cyberpunk'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.27.22:542][ 91]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2025.04.25-21.27.22:542][ 91]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2025.04.25-21.27.22:542][ 91]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2025.04.25-21.27.30:888][598]Cmd: quit
+[2025.04.25-21.27.30:890][598]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.27.30:890][598]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.27.30:891][598]LogSlate: Window 'GroupProject Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2025.04.25-21.27.30:982][598]LogWorld: UWorld::CleanupWorld for lcmilesLevel, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.27.30:985][598]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.27.30:988][598]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.25-21.27.30:996][598]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.27.31:018][598]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 6
+[2025.04.25-21.27.31:018][598]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6
+[2025.04.25-21.27.31:020][598]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6
+[2025.04.25-21.27.31:036][598]LogUObjectHash: Compacting FUObjectHashTables data took   2.04ms
+[2025.04.25-21.27.31:074][599]LogPlayLevel: Display: Destroying online subsystem :Context_13
+[2025.04.25-21.28.05:250][545]LogSlate: External Image Picker: DecompressImage failed
+[2025.04.25-21.28.05:497][546]LogChaosDD: Creating Chaos Debug Draw Scene for world World_8
+[2025.04.25-21.28.11:046][987]LogSlate: Window 'Project Settings' being destroyed
+[2025.04.25-21.28.11:062][987]LogSlate: Window 'Project Settings' being destroyed
+[2025.04.25-21.28.27:609][ 85]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 347.415588
+[2025.04.25-21.28.28:609][ 88]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.04.25-21.28.28:609][ 88]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 348.085083, Update Interval: 323.758667
+[2025.04.25-21.28.40:013][345]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.28.40:056][345]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/MyGameInstance] ([2] browsable assets)...
+[2025.04.25-21.28.40:056][345]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/MyGameInstance]
+[2025.04.25-21.28.40:062][345]LogSavePackage: Moving output files for package: /Game/Blueprints/MyGameInstance
+[2025.04.25-21.28.40:064][345]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/MyGameInstance4713A5BD4664A707E450CF99A8C52740.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/Blueprints/MyGameInstance.uasset'
+[2025.04.25-21.28.40:080][345]LogFileHelpers: InternalPromptForCheckoutAndSave took 66.656 ms (total: 145.494 ms)
+[2025.04.25-21.28.40:117][345]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.28.40:117][345]LogContentValidation: Enabled validators:
+[2025.04.25-21.28.40:117][345]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.28.40:117][345]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.28.40:117][345]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.28.40:117][345]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.28.40:117][345]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.28.40:117][345]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.28.40:117][345]AssetCheck: /Game/Blueprints/MyGameInstance Validating asset
+[2025.04.25-21.28.48:197][308]LogUObjectHash: Compacting FUObjectHashTables data took   1.26ms
+[2025.04.25-21.28.51:583][694]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.25-21.28.51:593][694]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.25-21.28.51:621][694]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.28.51:633][694]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012636s)
+[2025.04.25-21.28.51:633][694]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/lcmilesLevel.lcmilesLevel to /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel (0.012676s)
+[2025.04.25-21.28.51:655][694]LogUObjectHash: Compacting FUObjectHashTables data took   1.24ms
+[2025.04.25-21.28.51:658][694]LogChaosDD: Creating Chaos Debug Draw Scene for world lcmilesLevel
+[2025.04.25-21.28.51:659][694]LogPlayLevel: PIE: World Init took: (0.001387s)
+[2025.04.25-21.28.51:661][694]LogAudio: Display: Creating Audio Device:                 Id: 7, Scope: Unique, Realtime: True
+[2025.04.25-21.28.51:661][694]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.25-21.28.51:661][694]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.25-21.28.51:661][694]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.25-21.28.51:661][694]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.25-21.28.51:661][694]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.25-21.28.51:661][694]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.25-21.28.51:661][694]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.25-21.28.51:661][694]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.25-21.28.51:661][694]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.25-21.28.51:661][694]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.25-21.28.51:661][694]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.25-21.28.51:663][694]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.25-21.28.51:694][694]LogAudioMixer: Display: Using Audio Hardware Device SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+[2025.04.25-21.28.51:694][694]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.25-21.28.51:694][694]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.25-21.28.51:694][694]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.25-21.28.51:694][694]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=7
+[2025.04.25-21.28.51:694][694]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=7
+[2025.04.25-21.28.51:697][694]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=7
+[2025.04.25-21.28.51:697][694]LogInit: FAudioDevice initialized with ID 7.
+[2025.04.25-21.28.51:697][694]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=7
+[2025.04.25-21.28.51:697][694]LogAudio: Display: Audio Device (ID: 7) registered with world 'lcmilesLevel'.
+[2025.04.25-21.28.51:697][694]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 7
+[2025.04.25-21.28.51:700][694]LogLoad: Game class is 'BP_lcmilesGM_C'
+[2025.04.25-21.28.51:713][694]LogWorld: Bringing World /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel up for play (max tick rate 0) at 2025.04.25-16.28.51
+[2025.04.25-21.28.51:713][694]LogWorld: Bringing up level for play took: 0.013176
+[2025.04.25-21.28.51:716][694]LogOnline: OSS: Created online subsystem instance for: :Context_15
+[2025.04.25-21.28.51:719][694]PIE: Server logged in
+[2025.04.25-21.28.51:721][694]PIE: Play in editor total start time 0.128 seconds.
+[2025.04.25-21.28.51:727][694]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'S_MainAmbient'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.28.51:727][694]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'cyberpunk'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.28.52:638][743]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2025.04.25-21.28.52:638][743]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2025.04.25-21.28.52:638][743]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2025.04.25-21.28.58:682][117]Cmd: quit
+[2025.04.25-21.28.58:683][117]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.28.58:683][117]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.28.58:712][117]LogWorld: UWorld::CleanupWorld for lcmilesLevel, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.28.58:715][117]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.28.58:717][117]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.25-21.28.58:723][117]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.28.58:745][117]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.28.58:746][117]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 7
+[2025.04.25-21.28.58:746][117]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7
+[2025.04.25-21.28.58:748][117]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7
+[2025.04.25-21.28.58:757][117]LogUObjectHash: Compacting FUObjectHashTables data took   1.76ms
+[2025.04.25-21.28.58:809][118]LogPlayLevel: Display: Destroying online subsystem :Context_15
+[2025.04.25-21.29.00:091][269]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.25-21.29.00:104][269]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.25-21.29.00:141][269]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.29.00:155][269]LogPlayLevel: PIE: StaticDuplicateObject took: (0.014058s)
+[2025.04.25-21.29.00:155][269]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/lcmilesLevel.lcmilesLevel to /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel (0.014108s)
+[2025.04.25-21.29.00:177][269]LogUObjectHash: Compacting FUObjectHashTables data took   1.70ms
+[2025.04.25-21.29.00:179][269]LogChaosDD: Creating Chaos Debug Draw Scene for world lcmilesLevel
+[2025.04.25-21.29.00:180][269]LogPlayLevel: PIE: World Init took: (0.001296s)
+[2025.04.25-21.29.00:181][269]LogAudio: Display: Creating Audio Device:                 Id: 8, Scope: Unique, Realtime: True
+[2025.04.25-21.29.00:181][269]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.25-21.29.00:181][269]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.25-21.29.00:181][269]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.25-21.29.00:181][269]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.25-21.29.00:181][269]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.25-21.29.00:181][269]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.25-21.29.00:181][269]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.25-21.29.00:181][269]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.25-21.29.00:181][269]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.25-21.29.00:181][269]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.25-21.29.00:181][269]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.25-21.29.00:183][269]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.25-21.29.00:214][269]LogAudioMixer: Display: Using Audio Hardware Device SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+[2025.04.25-21.29.00:215][269]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.25-21.29.00:215][269]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.25-21.29.00:215][269]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.25-21.29.00:216][269]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=8
+[2025.04.25-21.29.00:216][269]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=8
+[2025.04.25-21.29.00:218][269]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=8
+[2025.04.25-21.29.00:218][269]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=8
+[2025.04.25-21.29.00:218][269]LogInit: FAudioDevice initialized with ID 8.
+[2025.04.25-21.29.00:218][269]LogAudio: Display: Audio Device (ID: 8) registered with world 'lcmilesLevel'.
+[2025.04.25-21.29.00:218][269]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 8
+[2025.04.25-21.29.00:221][269]LogLoad: Game class is 'BP_lcmilesGM_C'
+[2025.04.25-21.29.00:231][269]LogWorld: Bringing World /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel up for play (max tick rate 0) at 2025.04.25-16.29.00
+[2025.04.25-21.29.00:232][269]LogWorld: Bringing up level for play took: 0.010977
+[2025.04.25-21.29.00:234][269]LogOnline: OSS: Created online subsystem instance for: :Context_16
+[2025.04.25-21.29.00:237][269]PIE: Server logged in
+[2025.04.25-21.29.00:239][269]PIE: Play in editor total start time 0.134 seconds.
+[2025.04.25-21.29.00:244][269]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'S_MainAmbient'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.29.00:244][269]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'cyberpunk'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.29.01:257][327]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2025.04.25-21.29.01:257][327]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2025.04.25-21.29.01:257][327]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2025.04.25-21.29.07:281][688]Cmd: quit
+[2025.04.25-21.29.07:282][688]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.29.07:282][688]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.29.07:322][688]LogWorld: UWorld::CleanupWorld for lcmilesLevel, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.29.07:325][688]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.29.07:328][688]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.25-21.29.07:333][688]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.29.07:354][688]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.29.07:355][688]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 8
+[2025.04.25-21.29.07:355][688]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8
+[2025.04.25-21.29.07:357][688]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8
+[2025.04.25-21.29.07:365][688]LogUObjectHash: Compacting FUObjectHashTables data took   1.52ms
+[2025.04.25-21.29.07:419][689]LogPlayLevel: Display: Destroying online subsystem :Context_16
+[2025.04.25-21.29.08:633][831]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.25-21.29.08:644][831]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.25-21.29.08:671][831]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.29.08:686][831]LogPlayLevel: PIE: StaticDuplicateObject took: (0.014589s)
+[2025.04.25-21.29.08:686][831]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/lcmilesLevel.lcmilesLevel to /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel (0.014630s)
+[2025.04.25-21.29.08:707][831]LogUObjectHash: Compacting FUObjectHashTables data took   1.24ms
+[2025.04.25-21.29.08:709][831]LogChaosDD: Creating Chaos Debug Draw Scene for world lcmilesLevel
+[2025.04.25-21.29.08:711][831]LogPlayLevel: PIE: World Init took: (0.001377s)
+[2025.04.25-21.29.08:711][831]LogAudio: Display: Creating Audio Device:                 Id: 9, Scope: Unique, Realtime: True
+[2025.04.25-21.29.08:711][831]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.25-21.29.08:711][831]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.25-21.29.08:711][831]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.25-21.29.08:711][831]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.25-21.29.08:711][831]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.25-21.29.08:711][831]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.25-21.29.08:711][831]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.25-21.29.08:711][831]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.25-21.29.08:711][831]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.25-21.29.08:711][831]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.25-21.29.08:711][831]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.25-21.29.08:714][831]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.25-21.29.08:743][831]LogAudioMixer: Display: Using Audio Hardware Device SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+[2025.04.25-21.29.08:743][831]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.25-21.29.08:743][831]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.25-21.29.08:743][831]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.25-21.29.08:744][831]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=9
+[2025.04.25-21.29.08:744][831]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=9
+[2025.04.25-21.29.08:746][831]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=9
+[2025.04.25-21.29.08:746][831]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=9
+[2025.04.25-21.29.08:746][831]LogInit: FAudioDevice initialized with ID 9.
+[2025.04.25-21.29.08:746][831]LogAudio: Display: Audio Device (ID: 9) registered with world 'lcmilesLevel'.
+[2025.04.25-21.29.08:746][831]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 9
+[2025.04.25-21.29.08:749][831]LogLoad: Game class is 'BP_lcmilesGM_C'
+[2025.04.25-21.29.08:767][831]LogWorld: Bringing World /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel up for play (max tick rate 0) at 2025.04.25-16.29.08
+[2025.04.25-21.29.08:767][831]LogWorld: Bringing up level for play took: 0.017521
+[2025.04.25-21.29.08:769][831]LogOnline: OSS: Created online subsystem instance for: :Context_17
+[2025.04.25-21.29.08:772][831]PIE: Server logged in
+[2025.04.25-21.29.08:773][831]PIE: Play in editor total start time 0.13 seconds.
+[2025.04.25-21.29.08:778][831]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'S_MainAmbient'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.29.08:778][831]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'cyberpunk'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.29.13:162][ 85]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2025.04.25-21.29.13:162][ 85]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2025.04.25-21.29.13:162][ 85]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2025.04.25-21.29.17:513][362]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2025.04.25-21.29.17:513][362]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> CapturePermanently
+[2025.04.25-21.29.24:662][826]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2025.04.25-21.29.24:662][826]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> CaptureDuringMouseDown
+[2025.04.25-21.29.25:482][881]Cmd: quit
+[2025.04.25-21.29.25:483][881]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.29.25:483][881]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.29.25:512][881]LogWorld: UWorld::CleanupWorld for lcmilesLevel, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.29.25:515][881]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.29.25:518][881]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.25-21.29.25:524][881]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.29.25:544][881]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.29.25:544][881]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 9
+[2025.04.25-21.29.25:545][881]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=9
+[2025.04.25-21.29.25:546][881]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=9
+[2025.04.25-21.29.25:556][881]LogUObjectHash: Compacting FUObjectHashTables data took   2.10ms
+[2025.04.25-21.29.25:607][882]LogPlayLevel: Display: Destroying online subsystem :Context_17
+[2025.04.25-21.29.40:177][567]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.rcbCharacterNew_BP
+[2025.04.25-21.29.40:178][567]LogChaosDD: Creating Chaos Debug Draw Scene for world World_9
+[2025.04.25-21.29.40:240][567]LogStreaming: Display: FlushAsyncLoading(530): 1 QueuedPackages, 0 AsyncPackages
+[2025.04.25-21.29.41:181][570]LogChaosDD: Creating Chaos Debug Draw Scene for world World_10
+[2025.04.25-21.30.16:059][890]LogStreaming: Display: FlushAsyncLoading(532): 1 QueuedPackages, 0 AsyncPackages
+[2025.04.25-21.30.16:060][890]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/BP_Save.BP_Save_C'",MemberName="PlayerPos",MemberGuid=6A493EDE4FF7E5E6D93BB19D8C133A40)'
+[2025.04.25-21.30.16:061][890]LogProperty: Warning: ClassProperty /Script/BlueprintGraph.K2Node_DynamicCast:TargetType: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/BP_Save.BP_Save_C'"'
+[2025.04.25-21.30.16:062][890]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/BP_Save.BP_Save_C'",MemberName="PlayerPos",MemberGuid=6A493EDE4FF7E5E6D93BB19D8C133A40)'
+[2025.04.25-21.30.16:065][890]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/BP_Save.BP_Save_C'",MemberName="InventoryStruct",MemberGuid=5C75CB304B52335B4B5BF5B63E2E748C)'
+[2025.04.25-21.30.16:066][890]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/BP_Save.BP_Save_C'",MemberName="InventoryStruct",MemberGuid=5C75CB304B52335B4B5BF5B63E2E748C)'
+[2025.04.25-21.30.16:066][890]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/Inventory/InventorySystem.InventorySystem_C'",MemberName="Content",MemberGuid=0581AB864FBCBDF410A0299195F1E84F)'
+[2025.04.25-21.30.16:067][890]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/Inventory/InventorySystem.InventorySystem_C'",MemberName="Content",MemberGuid=0581AB864FBCBDF410A0299195F1E84F)'
+[2025.04.25-21.30.16:068][890]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/BP_Save.BP_Save_C'",MemberName="ObjectiveStruct",MemberGuid=293DE6E045E91CE3E213E8A77663BDB1)'
+[2025.04.25-21.30.16:069][890]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/Objectives/Completed_Objectives.Completed_Objectives_C'",MemberName="Content",MemberGuid=FEF1B2D04DEA2FC6D18E6085A4EC21B7)'
+[2025.04.25-21.30.16:070][890]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/BP_Save.BP_Save_C'",MemberName="ObjectiveStruct",MemberGuid=293DE6E045E91CE3E213E8A77663BDB1)'
+[2025.04.25-21.30.16:071][890]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/Objectives/Completed_Objectives.Completed_Objectives_C'",MemberName="Content",MemberGuid=FEF1B2D04DEA2FC6D18E6085A4EC21B7)'
+[2025.04.25-21.30.54:736][ 72]LogEditorClassViewer: Warning: AssetRegistry Blueprint /Game/Meshes/Loader/SK_Loader_Skeleton_AnimBlueprint.SK_Loader_Skeleton_AnimBlueprint is missing tag value for GeneratedClass. Blueprint will not be available to ClassViewer when unloaded.
+[2025.04.25-21.30.54:737][ 72]LogEditorClassViewer: Warning: AssetRegistry Blueprint /Game/Meshes/ForkLift/SK_ForkLift_Skeleton_AnimBlueprint.SK_ForkLift_Skeleton_AnimBlueprint is missing tag value for GeneratedClass. Blueprint will not be available to ClassViewer when unloaded.
+[2025.04.25-21.31.10:221][694]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.31.10:262][694]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP] ([2] browsable assets)...
+[2025.04.25-21.31.10:320][694]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.rcbCharacterNew_BP]
+[2025.04.25-21.31.10:320][694]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP]
+[2025.04.25-21.31.10:373][694]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP
+[2025.04.25-21.31.10:375][694]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacterNew_BPEAC2FA7240403D5FCD0DE6807A1E1EAE.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.uasset'
+[2025.04.25-21.31.10:392][694]LogFileHelpers: InternalPromptForCheckoutAndSave took 170.623 ms (total: 316.117 ms)
+[2025.04.25-21.31.10:431][694]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.31.10:431][694]LogContentValidation: Enabled validators:
+[2025.04.25-21.31.10:431][694]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.31.10:431][694]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.31.10:431][694]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.31.10:431][694]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.31.10:431][694]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.31.10:431][694]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.31.10:431][694]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP Validating asset
+[2025.04.25-21.31.15:469][260]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.31.15:505][260]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP] ([2] browsable assets)...
+[2025.04.25-21.31.15:505][260]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP]
+[2025.04.25-21.31.15:555][260]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP
+[2025.04.25-21.31.15:557][260]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacterNew_BP26A2150242F17646B4BC62B7A1B7A9D5.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.uasset'
+[2025.04.25-21.31.15:571][260]LogFileHelpers: InternalPromptForCheckoutAndSave took 102.368 ms (total: 418.485 ms)
+[2025.04.25-21.31.15:611][260]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.31.15:611][260]LogContentValidation: Enabled validators:
+[2025.04.25-21.31.15:611][260]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.31.15:611][260]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.31.15:611][260]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.31.15:611][260]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.31.15:611][260]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.31.15:611][260]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.31.15:611][260]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP Validating asset
+[2025.04.25-21.31.57:786][863]LogSlate: Took 0.007060 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensedItalic.ttf' (160K)
+[2025.04.25-21.32.10:395][441]LogSlate: Window 'Change Variable Type' being destroyed
+[2025.04.25-21.32.16:690][ 47]LogSlate: Window 'Change Variable Type' being destroyed
+[2025.04.25-21.32.31:305][436]LogSlate: Window 'Find in Blueprints' being destroyed
+[2025.04.25-21.32.31:319][436]LogSlate: Window 'Find in Blueprints' being destroyed
+[2025.04.25-21.32.54:939][959]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.32.54:985][959]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP] ([2] browsable assets)...
+[2025.04.25-21.32.55:037][959]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.rcbCharacterNew_BP]
+[2025.04.25-21.32.55:037][959]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP]
+[2025.04.25-21.32.55:091][959]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP
+[2025.04.25-21.32.55:093][959]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacterNew_BPFBDFC8C9455DC4C6EDFB1DA015E5A6BC.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.uasset'
+[2025.04.25-21.32.55:109][959]LogFileHelpers: InternalPromptForCheckoutAndSave took 170.995 ms (total: 589.480 ms)
+[2025.04.25-21.32.55:150][959]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.32.55:150][959]LogContentValidation: Enabled validators:
+[2025.04.25-21.32.55:150][959]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.32.55:150][959]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.32.55:150][959]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.32.55:150][959]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.32.55:150][959]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.32.55:150][959]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.32.55:150][959]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP Validating asset
+[2025.04.25-21.32.56:453][ 87]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.32.56:505][ 87]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP] ([2] browsable assets)...
+[2025.04.25-21.32.56:505][ 87]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP]
+[2025.04.25-21.32.56:558][ 87]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP
+[2025.04.25-21.32.56:559][ 87]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacterNew_BP251E301A488A9F771FF4C0898FBF9325.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.uasset'
+[2025.04.25-21.32.56:577][ 87]LogFileHelpers: InternalPromptForCheckoutAndSave took 123.601 ms (total: 713.082 ms)
+[2025.04.25-21.32.56:621][ 87]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.32.56:622][ 87]LogContentValidation: Enabled validators:
+[2025.04.25-21.32.56:622][ 87]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.32.56:622][ 87]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.32.56:622][ 87]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.32.56:622][ 87]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.32.56:622][ 87]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.32.56:622][ 87]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.32.56:622][ 87]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP Validating asset
+[2025.04.25-21.32.57:127][122]LogUObjectHash: Compacting FUObjectHashTables data took   2.06ms
+[2025.04.25-21.33.48:718][837]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.33.48:756][837]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP] ([2] browsable assets)...
+[2025.04.25-21.33.48:813][837]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.rcbCharacterNew_BP]
+[2025.04.25-21.33.48:813][837]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP]
+[2025.04.25-21.33.48:870][837]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP
+[2025.04.25-21.33.48:872][837]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacterNew_BP5987B68A4B77B89D37F60D997557A7D9.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.uasset'
+[2025.04.25-21.33.48:889][837]LogFileHelpers: InternalPromptForCheckoutAndSave took 171.383 ms (total: 884.465 ms)
+[2025.04.25-21.33.48:930][837]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.33.48:930][837]LogContentValidation: Enabled validators:
+[2025.04.25-21.33.48:930][837]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.33.48:930][837]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.33.48:930][837]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.33.48:930][837]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.33.48:931][837]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.33.48:931][837]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.33.48:931][837]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP Validating asset
+[2025.04.25-21.33.51:482][129]LogUObjectHash: Compacting FUObjectHashTables data took   1.32ms
+[2025.04.25-21.33.55:402][526]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 675.212952
+[2025.04.25-21.33.55:510][537]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.04.25-21.33.55:510][538]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 675.311829, Update Interval: 317.212433
+[2025.04.25-21.34.34:505][888]LogEditorTransaction: Undo Paste clipboard contents
+[2025.04.25-21.34.42:394][993]LogStreaming: Display: FlushAsyncLoading(587): 1 QueuedPackages, 0 AsyncPackages
+[2025.04.25-21.34.42:395][993]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/BP_Save.BP_Save_C'",MemberName="PlayerPos",MemberGuid=6A493EDE4FF7E5E6D93BB19D8C133A40)'
+[2025.04.25-21.34.42:396][993]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/BP_Save.BP_Save_C'",MemberName="InventoryStruct",MemberGuid=5C75CB304B52335B4B5BF5B63E2E748C)'
+[2025.04.25-21.34.42:397][993]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/BP_Save.BP_Save_C'",MemberName="ObjectiveStruct",MemberGuid=293DE6E045E91CE3E213E8A77663BDB1)'
+[2025.04.25-21.34.42:398][993]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/Objectives/Completed_Objectives.Completed_Objectives_C'",MemberName="Content",MemberGuid=FEF1B2D04DEA2FC6D18E6085A4EC21B7)'
+[2025.04.25-21.35.48:617][945]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.35.48:654][945]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP] ([2] browsable assets)...
+[2025.04.25-21.35.48:718][945]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.rcbCharacterNew_BP]
+[2025.04.25-21.35.48:718][945]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP]
+[2025.04.25-21.35.48:770][945]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP
+[2025.04.25-21.35.48:772][945]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacterNew_BP9DFCE0AD4BD58A8F3591C0B6B4290A77.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.uasset'
+[2025.04.25-21.35.48:788][945]LogFileHelpers: InternalPromptForCheckoutAndSave took 171.263 ms (total: 1.05 sec)
+[2025.04.25-21.35.48:835][945]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.35.48:835][945]LogContentValidation: Enabled validators:
+[2025.04.25-21.35.48:835][945]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.35.48:835][945]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.35.48:835][945]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.35.48:835][945]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.35.48:835][945]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.35.48:835][945]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.35.48:835][945]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP Validating asset
+[2025.04.25-21.36.07:776][427]LogStreaming: Display: FlushAsyncLoading(607): 1 QueuedPackages, 0 AsyncPackages
+[2025.04.25-21.36.07:776][427]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/Inventory/InventorySystem.InventorySystem_C'",MemberName="Content",MemberGuid=0581AB864FBCBDF410A0299195F1E84F)'
+[2025.04.25-21.36.07:777][427]LogProperty: Warning: ObjectProperty /Script/Engine.MemberReference:MemberParent: unresolved reference to '"/Script/Engine.BlueprintGeneratedClass'/Game/Objectives/Completed_Objectives.Completed_Objectives_C'",MemberName="Content",MemberGuid=FEF1B2D04DEA2FC6D18E6085A4EC21B7)'
+[2025.04.25-21.38.37:382][210]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.38.37:426][210]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP] ([2] browsable assets)...
+[2025.04.25-21.38.37:494][210]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.rcbCharacterNew_BP]
+[2025.04.25-21.38.37:494][210]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP]
+[2025.04.25-21.38.37:546][210]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP
+[2025.04.25-21.38.37:548][210]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacterNew_BPB37D011048DDBF30C13D9B9057A2F2C4.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.uasset'
+[2025.04.25-21.38.37:567][210]LogFileHelpers: InternalPromptForCheckoutAndSave took 184.577 ms (total: 1.24 sec)
+[2025.04.25-21.38.37:616][210]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.38.37:616][210]LogContentValidation: Enabled validators:
+[2025.04.25-21.38.37:616][210]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.38.37:616][210]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.38.37:616][210]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.38.37:616][210]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.38.37:616][210]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.38.37:616][210]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.38.37:616][210]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP Validating asset
+[2025.04.25-21.38.38:287][258]LogUObjectHash: Compacting FUObjectHashTables data took   1.75ms
+[2025.04.25-21.38.41:682][534]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.25-21.38.41:692][534]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.25-21.38.41:721][534]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.38.41:733][534]LogPlayLevel: PIE: StaticDuplicateObject took: (0.011942s)
+[2025.04.25-21.38.41:733][534]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/lcmilesLevel.lcmilesLevel to /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel (0.011979s)
+[2025.04.25-21.38.41:756][534]LogUObjectHash: Compacting FUObjectHashTables data took   1.90ms
+[2025.04.25-21.38.41:762][534]LogChaosDD: Creating Chaos Debug Draw Scene for world lcmilesLevel
+[2025.04.25-21.38.41:763][534]LogPlayLevel: PIE: World Init took: (0.001777s)
+[2025.04.25-21.38.41:765][534]LogAudio: Display: Creating Audio Device:                 Id: 10, Scope: Unique, Realtime: True
+[2025.04.25-21.38.41:765][534]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.25-21.38.41:765][534]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.25-21.38.41:765][534]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.25-21.38.41:765][534]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.25-21.38.41:765][534]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.25-21.38.41:765][534]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.25-21.38.41:765][534]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.25-21.38.41:765][534]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.25-21.38.41:765][534]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.25-21.38.41:765][534]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.25-21.38.41:765][534]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.25-21.38.41:767][534]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.25-21.38.41:806][534]LogAudioMixer: Display: Using Audio Hardware Device SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+[2025.04.25-21.38.41:806][534]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.25-21.38.41:806][534]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.25-21.38.41:806][534]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.25-21.38.41:807][534]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=10
+[2025.04.25-21.38.41:807][534]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=10
+[2025.04.25-21.38.41:809][534]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=10
+[2025.04.25-21.38.41:809][534]LogInit: FAudioDevice initialized with ID 10.
+[2025.04.25-21.38.41:809][534]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=10
+[2025.04.25-21.38.41:809][534]LogAudio: Display: Audio Device (ID: 10) registered with world 'lcmilesLevel'.
+[2025.04.25-21.38.41:809][534]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 10
+[2025.04.25-21.38.41:812][534]LogLoad: Game class is 'BP_lcmilesGM_C'
+[2025.04.25-21.38.41:823][534]LogWorld: Bringing World /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel up for play (max tick rate 0) at 2025.04.25-16.38.41
+[2025.04.25-21.38.41:823][534]LogWorld: Bringing up level for play took: 0.011670
+[2025.04.25-21.38.41:825][534]LogOnline: OSS: Created online subsystem instance for: :Context_20
+[2025.04.25-21.38.41:829][534]PIE: Server logged in
+[2025.04.25-21.38.41:830][534]PIE: Play in editor total start time 0.138 seconds.
+[2025.04.25-21.38.41:836][534]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'S_MainAmbient'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.38.41:836][534]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'cyberpunk'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.38.43:501][635]LogBlueprintUserMessages: [rcbCharacterNew_BP_C_0] Game Saved!
+[2025.04.25-21.38.50:229][ 63]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2025.04.25-21.38.50:229][ 63]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2025.04.25-21.38.50:229][ 63]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2025.04.25-21.38.52:587][210]Cmd: quit
+[2025.04.25-21.38.52:588][210]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.38.52:588][210]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.38.52:621][210]LogWorld: UWorld::CleanupWorld for lcmilesLevel, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.38.52:624][210]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.38.52:627][210]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.25-21.38.52:632][210]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.38.52:655][210]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.25-21.38.52:655][210]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 10
+[2025.04.25-21.38.52:655][210]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=10
+[2025.04.25-21.38.52:657][210]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=10
+[2025.04.25-21.38.52:662][210]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.38.52:666][210]LogUObjectHash: Compacting FUObjectHashTables data took   1.35ms
+[2025.04.25-21.38.52:717][211]LogPlayLevel: Display: Destroying online subsystem :Context_20
+[2025.04.25-21.38.54:503][402]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.25-21.38.54:504][402]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.38.54:520][402]LogPlayLevel: PIE: StaticDuplicateObject took: (0.015631s)
+[2025.04.25-21.38.54:520][402]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/lcmilesLevel.lcmilesLevel to /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel (0.015670s)
+[2025.04.25-21.38.54:542][402]LogUObjectHash: Compacting FUObjectHashTables data took   1.91ms
+[2025.04.25-21.38.54:545][402]LogChaosDD: Creating Chaos Debug Draw Scene for world lcmilesLevel
+[2025.04.25-21.38.54:547][402]LogPlayLevel: PIE: World Init took: (0.001401s)
+[2025.04.25-21.38.54:547][402]LogAudio: Display: Creating Audio Device:                 Id: 11, Scope: Unique, Realtime: True
+[2025.04.25-21.38.54:547][402]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.25-21.38.54:547][402]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.25-21.38.54:547][402]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.25-21.38.54:547][402]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.25-21.38.54:547][402]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.25-21.38.54:547][402]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.25-21.38.54:547][402]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.25-21.38.54:547][402]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.25-21.38.54:547][402]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.25-21.38.54:547][402]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.25-21.38.54:547][402]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.25-21.38.54:550][402]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.25-21.38.54:588][402]LogAudioMixer: Display: Using Audio Hardware Device SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+[2025.04.25-21.38.54:589][402]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.25-21.38.54:589][402]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.25-21.38.54:589][402]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.25-21.38.54:589][402]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=11
+[2025.04.25-21.38.54:589][402]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=11
+[2025.04.25-21.38.54:592][402]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=11
+[2025.04.25-21.38.54:592][402]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=11
+[2025.04.25-21.38.54:592][402]LogInit: FAudioDevice initialized with ID 11.
+[2025.04.25-21.38.54:592][402]LogAudio: Display: Audio Device (ID: 11) registered with world 'lcmilesLevel'.
+[2025.04.25-21.38.54:592][402]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 11
+[2025.04.25-21.38.54:596][402]LogLoad: Game class is 'BP_lcmilesGM_C'
+[2025.04.25-21.38.54:606][402]LogWorld: Bringing World /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel up for play (max tick rate 0) at 2025.04.25-16.38.54
+[2025.04.25-21.38.54:606][402]LogWorld: Bringing up level for play took: 0.010801
+[2025.04.25-21.38.54:609][402]LogOnline: OSS: Created online subsystem instance for: :Context_21
+[2025.04.25-21.38.54:613][402]PIE: Server logged in
+[2025.04.25-21.38.54:615][402]PIE: Play in editor total start time 0.111 seconds.
+[2025.04.25-21.38.54:620][402]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'S_MainAmbient'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.38.54:620][402]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'cyberpunk'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.38.56:433][515]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.38.56:433][515]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.38.56:433][515]LogWorld: UWorld::CleanupWorld for lcmilesLevel, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.38.56:435][515]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.38.56:438][515]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.25-21.38.56:443][515]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.38.56:464][515]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.38.56:465][515]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 11
+[2025.04.25-21.38.56:465][515]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=11
+[2025.04.25-21.38.56:467][515]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=11
+[2025.04.25-21.38.56:475][515]LogUObjectHash: Compacting FUObjectHashTables data took   1.32ms
+[2025.04.25-21.38.56:517][516]LogPlayLevel: Display: Destroying online subsystem :Context_21
+[2025.04.25-21.39.06:433][633]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.25-21.39.06:442][633]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.25-21.39.06:442][633]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.39.06:454][633]LogPlayLevel: PIE: StaticDuplicateObject took: (0.011641s)
+[2025.04.25-21.39.06:454][633]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/lcmilesLevel.lcmilesLevel to /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel (0.011672s)
+[2025.04.25-21.39.06:475][633]LogUObjectHash: Compacting FUObjectHashTables data took   1.22ms
+[2025.04.25-21.39.06:477][633]LogChaosDD: Creating Chaos Debug Draw Scene for world lcmilesLevel
+[2025.04.25-21.39.06:479][633]LogPlayLevel: PIE: World Init took: (0.001287s)
+[2025.04.25-21.39.06:480][633]LogAudio: Display: Creating Audio Device:                 Id: 12, Scope: Unique, Realtime: True
+[2025.04.25-21.39.06:480][633]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.25-21.39.06:480][633]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.25-21.39.06:480][633]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.25-21.39.06:480][633]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.25-21.39.06:480][633]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.25-21.39.06:480][633]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.25-21.39.06:480][633]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.25-21.39.06:480][633]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.25-21.39.06:480][633]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.25-21.39.06:480][633]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.25-21.39.06:480][633]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.25-21.39.06:482][633]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.25-21.39.06:513][633]LogAudioMixer: Display: Using Audio Hardware Device SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+[2025.04.25-21.39.06:513][633]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.25-21.39.06:513][633]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.25-21.39.06:513][633]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.25-21.39.06:514][633]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=12
+[2025.04.25-21.39.06:514][633]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=12
+[2025.04.25-21.39.06:515][633]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=12
+[2025.04.25-21.39.06:515][633]LogInit: FAudioDevice initialized with ID 12.
+[2025.04.25-21.39.06:515][633]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=12
+[2025.04.25-21.39.06:515][633]LogAudio: Display: Audio Device (ID: 12) registered with world 'lcmilesLevel'.
+[2025.04.25-21.39.06:515][633]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 12
+[2025.04.25-21.39.06:547][633]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.39.06:547][633]LogLoad: Game class is 'BP_lcmilesGM_C'
+[2025.04.25-21.39.06:560][633]LogWorld: Bringing World /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel up for play (max tick rate 0) at 2025.04.25-16.39.06
+[2025.04.25-21.39.06:561][633]LogWorld: Bringing up level for play took: 0.013323
+[2025.04.25-21.39.06:563][633]LogOnline: OSS: Created online subsystem instance for: :Context_22
+[2025.04.25-21.39.06:573][633]PIE: Server logged in
+[2025.04.25-21.39.06:577][633]PIE: Play in editor total start time 0.135 seconds.
+[2025.04.25-21.39.06:584][633]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'S_MainAmbient'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.39.06:584][633]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'cyberpunk'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.39.10:182][780]LogBlueprintUserMessages: [rcbCharacterNew_BP_C_0] Game Saved!
+[2025.04.25-21.39.11:158][836]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2025.04.25-21.39.11:158][836]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2025.04.25-21.39.11:158][836]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2025.04.25-21.39.15:519][ 84]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2025.04.25-21.39.15:519][ 84]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> CapturePermanently
+[2025.04.25-21.39.17:320][194]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2025.04.25-21.39.17:320][194]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> CaptureDuringMouseDown
+[2025.04.25-21.39.17:846][230]Cmd: quit
+[2025.04.25-21.39.17:846][230]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.39.17:847][230]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.39.17:847][230]LogSlate: Window 'GroupProject Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2025.04.25-21.39.17:912][230]LogWorld: UWorld::CleanupWorld for lcmilesLevel, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.39.17:914][230]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.39.17:917][230]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.25-21.39.17:922][230]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.39.17:945][230]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 12
+[2025.04.25-21.39.17:945][230]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=12
+[2025.04.25-21.39.17:947][230]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=12
+[2025.04.25-21.39.17:954][230]LogUObjectHash: Compacting FUObjectHashTables data took   1.51ms
+[2025.04.25-21.39.17:993][231]LogPlayLevel: Display: Destroying online subsystem :Context_22
+[2025.04.25-21.39.19:634][395]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 999.449707
+[2025.04.25-21.39.19:725][406]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.04.25-21.39.19:726][407]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 999.534790, Update Interval: 347.738892
+[2025.04.25-21.39.37:484][309]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.39.37:524][309]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP] ([2] browsable assets)...
+[2025.04.25-21.39.37:595][309]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.rcbCharacterNew_BP]
+[2025.04.25-21.39.37:595][309]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP]
+[2025.04.25-21.39.37:657][309]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP
+[2025.04.25-21.39.37:659][309]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacterNew_BP621652A4426A74E7FD3676AEB62EE990.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.uasset'
+[2025.04.25-21.39.37:675][309]LogFileHelpers: InternalPromptForCheckoutAndSave took 191.578 ms (total: 1.43 sec)
+[2025.04.25-21.39.37:725][309]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.39.37:725][309]LogContentValidation: Enabled validators:
+[2025.04.25-21.39.37:725][309]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.39.37:725][309]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.39.37:725][309]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.39.37:725][309]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.39.37:725][309]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.39.37:725][309]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.39.37:725][309]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP Validating asset
+[2025.04.25-21.39.46:245][262]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/BP_Save.BP_Save
+[2025.04.25-21.39.46:246][262]LogChaosDD: Creating Chaos Debug Draw Scene for world World_11
+[2025.04.25-21.39.48:459][403]LogUObjectHash: Compacting FUObjectHashTables data took   1.34ms
+[2025.04.25-21.39.51:892][706]LogSlate: Window 'BP_Save' being destroyed
+[2025.04.25-21.40.36:361][422]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.40.36:403][422]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP] ([2] browsable assets)...
+[2025.04.25-21.40.36:467][422]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.rcbCharacterNew_BP]
+[2025.04.25-21.40.36:467][422]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP]
+[2025.04.25-21.40.36:523][422]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP
+[2025.04.25-21.40.36:525][422]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacterNew_BPE1E22B484F75DC171190598D11B30F89.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.uasset'
+[2025.04.25-21.40.36:544][422]LogFileHelpers: InternalPromptForCheckoutAndSave took 183.003 ms (total: 1.61 sec)
+[2025.04.25-21.40.36:594][422]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.40.36:594][422]LogContentValidation: Enabled validators:
+[2025.04.25-21.40.36:594][422]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.40.36:594][422]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.40.36:594][422]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.40.36:594][422]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.40.36:594][422]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.40.36:594][422]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.40.36:594][422]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP Validating asset
+[2025.04.25-21.40.37:319][492]LogUObjectHash: Compacting FUObjectHashTables data took   1.69ms
+[2025.04.25-21.40.38:756][604]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.25-21.40.38:770][604]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.25-21.40.38:770][604]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.40.38:782][604]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012465s)
+[2025.04.25-21.40.38:782][604]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/lcmilesLevel.lcmilesLevel to /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel (0.012499s)
+[2025.04.25-21.40.38:804][604]LogUObjectHash: Compacting FUObjectHashTables data took   1.34ms
+[2025.04.25-21.40.38:810][604]LogChaosDD: Creating Chaos Debug Draw Scene for world lcmilesLevel
+[2025.04.25-21.40.38:811][604]LogPlayLevel: PIE: World Init took: (0.001591s)
+[2025.04.25-21.40.38:812][604]LogAudio: Display: Creating Audio Device:                 Id: 13, Scope: Unique, Realtime: True
+[2025.04.25-21.40.38:812][604]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.25-21.40.38:812][604]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.25-21.40.38:812][604]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.25-21.40.38:812][604]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.25-21.40.38:812][604]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.25-21.40.38:812][604]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.25-21.40.38:812][604]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.25-21.40.38:812][604]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.25-21.40.38:812][604]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.25-21.40.38:813][604]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.25-21.40.38:813][604]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.25-21.40.38:815][604]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.25-21.40.38:845][604]LogAudioMixer: Display: Using Audio Hardware Device SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+[2025.04.25-21.40.38:846][604]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.25-21.40.38:846][604]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.25-21.40.38:846][604]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.25-21.40.38:847][604]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=13
+[2025.04.25-21.40.38:847][604]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=13
+[2025.04.25-21.40.38:849][604]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=13
+[2025.04.25-21.40.38:849][604]LogInit: FAudioDevice initialized with ID 13.
+[2025.04.25-21.40.38:849][604]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=13
+[2025.04.25-21.40.38:849][604]LogAudio: Display: Audio Device (ID: 13) registered with world 'lcmilesLevel'.
+[2025.04.25-21.40.38:849][604]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 13
+[2025.04.25-21.40.38:852][604]LogLoad: Game class is 'BP_lcmilesGM_C'
+[2025.04.25-21.40.38:862][604]LogWorld: Bringing World /Game/Maps/UEDPIE_0_lcmilesLevel.lcmilesLevel up for play (max tick rate 0) at 2025.04.25-16.40.38
+[2025.04.25-21.40.38:863][604]LogWorld: Bringing up level for play took: 0.010266
+[2025.04.25-21.40.38:865][604]LogOnline: OSS: Created online subsystem instance for: :Context_24
+[2025.04.25-21.40.38:869][604]PIE: Server logged in
+[2025.04.25-21.40.38:870][604]PIE: Play in editor total start time 0.101 seconds.
+[2025.04.25-21.40.38:877][604]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'S_MainAmbient'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.40.38:877][604]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'cyberpunk'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2025.04.25-21.40.41:578][768]LogBlueprintUserMessages: [rcbCharacterNew_BP_C_0] Game Loaded!
+[2025.04.25-21.40.43:693][898]LogBlueprintUserMessages: [rcbCharacterNew_BP_C_0] Game Saved!
+[2025.04.25-21.40.47:072][112]LogBlueprintUserMessages: [rcbCharacterNew_BP_C_0] Game Loaded!
+[2025.04.25-21.40.49:244][253]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2025.04.25-21.40.49:244][253]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2025.04.25-21.40.49:244][253]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2025.04.25-21.40.50:236][317]Cmd: quit
+[2025.04.25-21.40.50:236][317]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.40.50:236][317]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_lcmilesLevel
+[2025.04.25-21.40.50:263][317]LogWorld: UWorld::CleanupWorld for lcmilesLevel, bSessionEnded=true, bCleanupResources=true
+[2025.04.25-21.40.50:265][317]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.40.50:268][317]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.25-21.40.50:274][317]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.25-21.40.50:298][317]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.25-21.40.50:298][317]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 13
+[2025.04.25-21.40.50:298][317]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=13
+[2025.04.25-21.40.50:300][317]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=13
+[2025.04.25-21.40.50:304][317]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.25-21.40.50:309][317]LogUObjectHash: Compacting FUObjectHashTables data took   1.33ms
+[2025.04.25-21.40.50:359][318]LogPlayLevel: Display: Destroying online subsystem :Context_24
+[2025.04.25-21.41.11:137][652]LogUObjectHash: Compacting FUObjectHashTables data took   1.44ms
+[2025.04.25-21.41.46:478][352]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.41.46:523][352]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP] ([2] browsable assets)...
+[2025.04.25-21.41.46:599][352]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.rcbCharacterNew_BP]
+[2025.04.25-21.41.46:599][352]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP]
+[2025.04.25-21.41.46:663][352]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP
+[2025.04.25-21.41.46:665][352]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacterNew_BP91A654014A4F6E955BD512986E468A74.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.uasset'
+[2025.04.25-21.41.46:684][352]LogFileHelpers: InternalPromptForCheckoutAndSave took 205.570 ms (total: 1.82 sec)
+[2025.04.25-21.41.46:737][352]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.41.46:737][352]LogContentValidation: Enabled validators:
+[2025.04.25-21.41.46:737][352]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.41.46:737][352]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.41.46:737][352]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.41.46:737][352]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.41.46:737][352]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.41.46:737][352]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.41.46:737][352]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP Validating asset
+[2025.04.25-21.41.47:419][419]LogBlueprint: Error: [AssetLog] C:\Users\logan\OneDrive - UAB - The University of Alabama at Birmingham\UAB Files\SP 2025\CS-476\cs-476-final-project\GroupProject\Content\FirstPerson\Blueprints\Character\rcbCharacterNew_BP.uasset: [Compiler] The current value (0, 0, 0) of the ' Target Location ' pin is invalid: 'Target Location' in action 'FindRelativeLookAtRotation' must have an input wired into it ("by ref" params expect a valid input to operate on).
+[2025.04.25-21.41.47:470][419]LogUObjectHash: Compacting FUObjectHashTables data took   1.32ms
+[2025.04.25-21.42.04:381][ 73]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.25-21.42.04:417][ 73]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP] ([2] browsable assets)...
+[2025.04.25-21.42.04:487][ 73]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.rcbCharacterNew_BP]
+[2025.04.25-21.42.04:487][ 73]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP]
+[2025.04.25-21.42.04:540][ 73]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP
+[2025.04.25-21.42.04:541][ 73]LogSavePackage: Moving '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Saved/rcbCharacterNew_BPCFA318004B1A40F8798D459EB1AB1DA9.tmp' to '../../../../../../Users/logan/OneDrive - UAB - The University of Alabama at Birmingham/UAB Files/SP 2025/CS-476/cs-476-final-project/GroupProject/Content/FirstPerson/Blueprints/Character/rcbCharacterNew_BP.uasset'
+[2025.04.25-21.42.04:558][ 73]LogFileHelpers: InternalPromptForCheckoutAndSave took 176.983 ms (total: 1.99 sec)
+[2025.04.25-21.42.04:606][ 73]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.25-21.42.04:606][ 73]LogContentValidation: Enabled validators:
+[2025.04.25-21.42.04:606][ 73]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.25-21.42.04:606][ 73]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.25-21.42.04:606][ 73]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.25-21.42.04:606][ 73]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.25-21.42.04:606][ 73]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.25-21.42.04:606][ 73]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.25-21.42.04:606][ 73]AssetCheck: /Game/FirstPerson/Blueprints/Character/rcbCharacterNew_BP Validating asset
+[2025.04.25-21.42.05:575][165]LogUObjectHash: Compacting FUObjectHashTables data took   1.39ms
